@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "Parcial final de Isabela Carballo Gutierrez, Santiago Bravo Pareja",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "playwright test"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Braaaav0/Parcial-final.git"
