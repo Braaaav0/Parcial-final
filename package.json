@@ -1,0 +1,23 @@
+{
+  "name": "parcial-final",
+  "version": "1.0.0",
+  "description": "Parcial final de Isabela Carballo Gutierrez, Santiago Bravo Pareja",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Braaaav0/Parcial-final.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Braaaav0/Parcial-final/issues"
+  },
+  "homepage": "https://github.com/Braaaav0/Parcial-final#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
