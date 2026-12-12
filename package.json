@@ -4,7 +4,8 @@
   "description": "Parcial final de Isabela Carballo Gutierrez, Santiago Bravo Pareja",
   "main": "index.js",
   "scripts": {
-    "test": "playwright test"
+    "test": "node --env-file-if-exists=.env ./node_modules/@playwright/test/cli.js test",
+    "test:trace": "node --env-file-if-exists=.env ./node_modules/@playwright/test/cli.js test --project=chromium --trace=on"
   },
   "repository": {
     "type": "git",
